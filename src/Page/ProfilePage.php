@@ -1,8 +1,8 @@
 <?php
 
-namespace ErnestDefoe\Seo\Page;
+namespace Ernestdefoe\Seo\Page;
 
-use ErnestDefoe\Seo\SeoProperties;
+use Ernestdefoe\Seo\SeoProperties;
 use Flarum\Http\RequestUtil;
 use Flarum\User\UserRepository;
 use Illuminate\Support\Arr;

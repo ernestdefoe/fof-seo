@@ -1,10 +1,10 @@
 <?php
 
-namespace ErnestDefoe\Seo\Subscribers;
+namespace Ernestdefoe\Seo\Subscribers;
 
-use ErnestDefoe\Seo\SeoContentUtils;
-use ErnestDefoe\Seo\SeoMeta\Event\Created;
-use ErnestDefoe\Seo\SeoMeta\SeoMeta;
+use Ernestdefoe\Seo\SeoContentUtils;
+use Ernestdefoe\Seo\SeoMeta\Event\Created;
+use Ernestdefoe\Seo\SeoMeta\SeoMeta;
 use Flarum\Tags\Event as TagEvent;
 use Flarum\Tags\Tag;
 use Illuminate\Contracts\Events\Dispatcher;

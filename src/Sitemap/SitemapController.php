@@ -1,6 +1,6 @@
 <?php
 
-namespace ErnestDefoe\Seo\Sitemap;
+namespace Ernestdefoe\Seo\Sitemap;
 
 use Carbon\Carbon;
 use Flarum\Discussion\Discussion;

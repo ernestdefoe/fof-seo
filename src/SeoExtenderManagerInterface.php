@@ -1,8 +1,8 @@
 <?php
 
-namespace ErnestDefoe\Seo;
+namespace Ernestdefoe\Seo;
 
-use ErnestDefoe\Seo\Page\PageDriverInterface;
+use Ernestdefoe\Seo\Page\PageDriverInterface;
 use Illuminate\Support\Collection;
 
 interface SeoExtenderManagerInterface

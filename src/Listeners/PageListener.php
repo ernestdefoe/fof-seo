@@ -1,12 +1,12 @@
 <?php
 
-namespace ErnestDefoe\Seo\Listeners;
+namespace Ernestdefoe\Seo\Listeners;
 
 // Flarum classes
-use ErnestDefoe\Seo\Page\PageManager;
-use ErnestDefoe\Seo\SeoContentUtils;
-use ErnestDefoe\Seo\SeoMeta\SeoMeta;
-use ErnestDefoe\Seo\SeoProperties;
+use Ernestdefoe\Seo\Page\PageManager;
+use Ernestdefoe\Seo\SeoContentUtils;
+use Ernestdefoe\Seo\SeoMeta\SeoMeta;
+use Ernestdefoe\Seo\SeoProperties;
 use Flarum\Extension\ExtensionManager;
 use Flarum\Frontend\Document;
 use Flarum\Http\UrlGenerator;

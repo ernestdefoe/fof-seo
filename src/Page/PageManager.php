@@ -1,8 +1,8 @@
 <?php
 
-namespace ErnestDefoe\Seo\Page;
+namespace Ernestdefoe\Seo\Page;
 
-use ErnestDefoe\Seo\SeoExtenderManagerInterface;
+use Ernestdefoe\Seo\SeoExtenderManagerInterface;
 use Flarum\Extension\ExtensionManager;
 use Illuminate\Support\Collection;
 

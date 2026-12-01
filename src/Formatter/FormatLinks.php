@@ -1,6 +1,6 @@
 <?php
 
-namespace ErnestDefoe\Seo\Formatter;
+namespace Ernestdefoe\Seo\Formatter;
 
 use Flarum\Foundation\Application;
 use Flarum\Settings\SettingsRepositoryInterface;

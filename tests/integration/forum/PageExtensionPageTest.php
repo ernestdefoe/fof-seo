@@ -1,6 +1,6 @@
 <?php
 
-namespace ErnestDefoe\Seo\Tests\integration\forum;
+namespace Ernestdefoe\Seo\Tests\integration\forum;
 
 use Flarum\Testing\integration\TestCase;
 use PHPUnit\Framework\Attributes\Test;

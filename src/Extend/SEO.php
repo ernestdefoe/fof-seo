@@ -1,8 +1,8 @@
 <?php
 
-namespace ErnestDefoe\Seo\Extend;
+namespace Ernestdefoe\Seo\Extend;
 
-use ErnestDefoe\Seo\Page\PageManager;
+use Ernestdefoe\Seo\Page\PageManager;
 use Flarum\Extend\ExtenderInterface;
 use Flarum\Extension\Extension;
 use Illuminate\Contracts\Container\Container;
@@ -10,14 +10,14 @@ use Illuminate\Support\Arr;
 
 class SEO implements ExtenderInterface
 {
-    /** @var array<string, class-string<\ErnestDefoe\Seo\Page\PageDriverInterface>> */
+    /** @var array<string, class-string<\Ernestdefoe\Seo\Page\PageDriverInterface>> */
     protected $extenders = [];
 
     /**
      * Register a new extender.
      *
      * @param string $name Unique extender name
-     * @param class-string<\ErnestDefoe\Seo\Page\PageDriverInterface> $extender Extender class
+     * @param class-string<\Ernestdefoe\Seo\Page\PageDriverInterface> $extender Extender class
      */
     public function addExtender(string $name, string $extender): self
     {

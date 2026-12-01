@@ -1,9 +1,9 @@
 <?php
 
-namespace ErnestDefoe\Seo\SeoMeta;
+namespace Ernestdefoe\Seo\SeoMeta;
 
 use Carbon\Carbon;
-use ErnestDefoe\Seo\SeoMeta\Event\Created;
+use Ernestdefoe\Seo\SeoMeta\Event\Created;
 use Flarum\Database\AbstractModel;
 use Flarum\Foundation\EventGeneratorTrait;
 use Illuminate\Database\Eloquent\Model;

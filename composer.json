@@ -27,13 +27,12 @@
     },
     "autoload": {
         "psr-4": {
-            "ErnestDefoe\\Seo\\": "src/"
-        },
-        "files": ["compat.php"]
+            "Ernestdefoe\\Seo\\": "src/"
+        }
     },
     "autoload-dev": {
         "psr-4": {
-            "ErnestDefoe\\Seo\\Tests\\": "tests/"
+            "Ernestdefoe\\Seo\\Tests\\": "tests/"
         }
     },
     "require": {

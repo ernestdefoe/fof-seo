@@ -1,8 +1,8 @@
 <?php
 
-namespace ErnestDefoe\Seo\Api\Resource;
+namespace Ernestdefoe\Seo\Api\Resource;
 
-use ErnestDefoe\Seo\SeoMeta\SeoMeta;
+use Ernestdefoe\Seo\SeoMeta\SeoMeta;
 use Flarum\Api\Endpoint;
 use Flarum\Api\Resource\AbstractDatabaseResource;
 use Flarum\Api\Schema;
