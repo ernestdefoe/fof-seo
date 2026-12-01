@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Seo\Tests\integration\api;
+namespace ErnestDefoe\Seo\Tests\integration\api;
 
 use Carbon\Carbon;
 use Flarum\Testing\integration\RetrievesAuthorizedUsers;

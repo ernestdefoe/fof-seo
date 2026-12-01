@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Seo\Api\Controllers;
+namespace ErnestDefoe\Seo\Api\Controllers;
 
 use Flarum\Http\RequestUtil;
 use Flarum\Settings\SettingsRepositoryInterface;

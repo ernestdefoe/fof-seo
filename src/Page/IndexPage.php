@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Seo\Page;
+namespace ErnestDefoe\Seo\Page;
 
-use Ernestdefoe\Seo\SeoProperties;
+use ErnestDefoe\Seo\SeoProperties;
 use Flarum\Settings\SettingsRepositoryInterface;
 use Psr\Http\Message\ServerRequestInterface;
 

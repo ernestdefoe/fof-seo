@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Seo\Controller;
+namespace ErnestDefoe\Seo\Controller;
 
 use Flarum\Http\UrlGenerator;
 use Flarum\Settings\SettingsRepositoryInterface;

@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Seo\Page;
+namespace ErnestDefoe\Seo\Page;
 
-use Ernestdefoe\Seo\SeoMeta\SeoMeta;
-use Ernestdefoe\Seo\SeoProperties;
+use ErnestDefoe\Seo\SeoMeta\SeoMeta;
+use ErnestDefoe\Seo\SeoProperties;
 use Flarum\Http\RequestUtil;
 use FoF\Pages\PageRepository;
 use Illuminate\Contracts\Container\Container;

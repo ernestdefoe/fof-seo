@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Seo;
+namespace ErnestDefoe\Seo;
 
 /**
  * Stateless helpers for deriving SEO metadata from post content (description,

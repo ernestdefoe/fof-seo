@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Seo\Subscribers;
+namespace ErnestDefoe\Seo\Subscribers;
 
-use Ernestdefoe\Seo\SeoMeta\SeoMeta;
+use ErnestDefoe\Seo\SeoMeta\SeoMeta;
 use Flarum\Post\Event as PostEvent;
 use Illuminate\Contracts\Events\Dispatcher;
 use Psr\Log\LoggerInterface;

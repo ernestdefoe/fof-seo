@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Seo\Tests\integration\api;
+namespace ErnestDefoe\Seo\Tests\integration\api;
 
-use Ernestdefoe\Seo\Tests\integration\SeedsForum;
+use ErnestDefoe\Seo\Tests\integration\SeedsForum;
 use Flarum\Testing\integration\RetrievesAuthorizedUsers;
 use Flarum\Testing\integration\TestCase;
 use PHPUnit\Framework\Attributes\Test;

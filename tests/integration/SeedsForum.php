@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Seo\Tests\integration;
+namespace ErnestDefoe\Seo\Tests\integration;
 
 use Carbon\Carbon;
 

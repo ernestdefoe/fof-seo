@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Seo\Content;
+namespace ErnestDefoe\Seo\Content;
 
 use Flarum\Frontend\Document;
 use Flarum\Settings\SettingsRepositoryInterface;

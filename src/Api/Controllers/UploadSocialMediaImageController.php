@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Seo\Api\Controllers;
+namespace ErnestDefoe\Seo\Api\Controllers;
 
 use Flarum\Foundation\ValidationException;
 use Flarum\Http\RequestUtil;

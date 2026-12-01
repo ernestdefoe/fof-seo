@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Seo\Page;
+namespace ErnestDefoe\Seo\Page;
 
-use Ernestdefoe\Seo\SeoProperties;
+use ErnestDefoe\Seo\SeoProperties;
 use Psr\Http\Message\ServerRequestInterface;
 
 interface PageDriverInterface

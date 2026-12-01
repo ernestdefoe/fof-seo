@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Seo;
+namespace ErnestDefoe\Seo;
 
-use Ernestdefoe\Seo\Listeners\PageListener;
-use Ernestdefoe\Seo\SeoMeta\SeoMeta;
+use ErnestDefoe\Seo\Listeners\PageListener;
+use ErnestDefoe\Seo\SeoMeta\SeoMeta;
 
 /**
  * FlarumSeo Properties Extender.

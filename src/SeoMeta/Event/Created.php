@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Seo\SeoMeta\Event;
+namespace ErnestDefoe\Seo\SeoMeta\Event;
 
-use Ernestdefoe\Seo\SeoMeta\SeoMeta;
+use ErnestDefoe\Seo\SeoMeta\SeoMeta;
 
 class Created
 {

@@ -1,18 +1,18 @@
 <?php
 
-namespace Ernestdefoe\Seo;
+namespace ErnestDefoe\Seo;
 
-use Ernestdefoe\Seo\Api\Controllers\DeleteSocialMediaImageController;
-use Ernestdefoe\Seo\Api\Controllers\UploadSocialMediaImageController;
-use Ernestdefoe\Seo\Api\Resource\SeoMetaResource;
-use Ernestdefoe\Seo\Content\SearchEngineVerification;
-use Ernestdefoe\Seo\Controller\Robots;
-use Ernestdefoe\Seo\Extend\SEO;
-use Ernestdefoe\Seo\Formatter\FormatLinks;
-use Ernestdefoe\Seo\Listeners\PageListener;
-use Ernestdefoe\Seo\Page as SeoPage;
-use Ernestdefoe\Seo\SeoMeta\SeoMeta;
-use Ernestdefoe\Seo\Sitemap\SitemapController;
+use ErnestDefoe\Seo\Api\Controllers\DeleteSocialMediaImageController;
+use ErnestDefoe\Seo\Api\Controllers\UploadSocialMediaImageController;
+use ErnestDefoe\Seo\Api\Resource\SeoMetaResource;
+use ErnestDefoe\Seo\Content\SearchEngineVerification;
+use ErnestDefoe\Seo\Controller\Robots;
+use ErnestDefoe\Seo\Extend\SEO;
+use ErnestDefoe\Seo\Formatter\FormatLinks;
+use ErnestDefoe\Seo\Listeners\PageListener;
+use ErnestDefoe\Seo\Page as SeoPage;
+use ErnestDefoe\Seo\SeoMeta\SeoMeta;
+use ErnestDefoe\Seo\Sitemap\SitemapController;
 use Flarum\Api\Endpoint;
 use Flarum\Api\Resource\DiscussionResource;
 use Flarum\Api\Resource\ForumResource;
